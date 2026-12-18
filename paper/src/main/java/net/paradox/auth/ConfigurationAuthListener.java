@@ -1,7 +1,7 @@
 package net.paradox.auth;
 
 import io.papermc.paper.connection.PlayerConfigurationConnection;
-import io.papermc.paper.event.connection.PlayerConnectionCloseEvent;
+import com.destroystokyo.paper.event.player.PlayerConnectionCloseEvent
 import io.papermc.paper.event.connection.configuration.AsyncPlayerConnectionConfigureEvent;
 import io.papermc.paper.event.player.PlayerCustomClickEvent;
 import net.kyori.adventure.text.Component;
