@@ -1,0 +1,16 @@
+name: ParadoxAuth
+version: 1.0.0
+main: net.paradox.auth.ParadoxAuth
+api-version: '26.3'
+folia-supported: true
+load: STARTUP
+libraries:
+  - com.zaxxer:HikariCP:6.2.1
+  - at.favre.lib:bcrypt:0.10.2
+  - org.mariadb.jdbc:mariadb-java-client:3.5.1
+commands:
+  changepassword: { usage: "/changepassword <old> <new>" }
+  logout: { usage: "/logout" }
+  authadmin: { usage: "/authadmin <forceunregister|changepass|unlink|setiplimit|checkip|reload>", permission: paradoxauth.admin }
+permissions:
+  paradoxauth.admin: { default: op }

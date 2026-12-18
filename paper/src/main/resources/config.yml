@@ -1,0 +1,20 @@
+database:
+  # sqlite = single server only. Crossing servers REQUIRES mariadb (MySQL) shared by both.
+  type: sqlite
+  host: 127.0.0.1
+  port: 3306
+  name: auth
+  user: auth
+  password: ""
+  # true if the database is reached over the public internet
+  ssl: false
+ip-limit: 5
+# Exact names that skip the IP limit (permissions can't be checked before a player exists)
+ip-limit-bypass-names: []
+login-timeout-seconds: 90
+bruteforce:
+  attempts: 5
+  cooldown-minutes: 15
+password:
+  min-length: 8
+  bcrypt-cost: 12
